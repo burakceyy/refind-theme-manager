@@ -17,7 +17,7 @@ A lightweight, dependency-free Bash utility to easily install, switch, backup, a
 Clone the repository and run the installer script:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/burakceyy/refind-theme-manager
 cd refind-theme-manager
 chmod +x install.sh
 sudo ./install.sh
